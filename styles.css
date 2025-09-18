@@ -1,0 +1,54 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+  flex-direction: column;
+}
+h1 {
+  margin-bottom: 10px;
+}
+.scoreboard {
+  margin-bottom: 15px;
+  font-size: 1.2em;
+}
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 5px;
+}
+.cell {
+  width: 100px;
+  height: 100px;
+  background: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2.5em;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.cell.taken {
+  cursor: not-allowed;
+}
+#status {
+  margin-top: 15px;
+  font-size: 1.2em;
+}
+button {
+  margin-top: 15px;
+  padding: 8px 15px;
+  background: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+}
+button:hover {
+  background: #005ccc;
+}
